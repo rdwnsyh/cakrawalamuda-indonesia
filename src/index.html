@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Cakrawala Muda Indonesia - Menjelajah Cakrawala, Menginspirasi Indonesia
+    </title>
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Poppins", sans-serif;
+      }
+
+      /* Hero Animations */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      .animate-fadeInUp {
+        animation: fadeInUp 0.8s ease-out forwards;
+      }
+
+      .animate-fadeIn {
+        animation: fadeIn 1s ease-out forwards;
+      }
+
+      /* Swiper Custom Styling */
+      .swiper-pagination-bullet {
+        background: #14b8a6;
+        opacity: 0.5;
+        width: 12px;
+        height: 12px;
+      }
+
+      .swiper-pagination-bullet-active {
+        opacity: 1;
+        width: 32px;
+        border-radius: 6px;
+      }
+
+      .swiper-button-prev,
+      .swiper-button-next {
+        transition: all 0.3s ease;
+      }
+
+      .swiper-button-disabled {
+        opacity: 0.35;
+        cursor: not-allowed;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-slate-900">
+    <!-- Navbar - Transparent on Hero, Solid on Scroll -->
+    <nav
+      id="navbar"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-500"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <div class="flex items-center space-x-3">
+            <div
+              class="w-12 h-12 bg-gradient-to-br from-teal-600 to-teal-700 rounded-full flex items-center justify-center shadow-lg"
+            >
+              <span class="text-white font-bold text-lg">CM</span>
+            </div>
+            <span
+              id="logo-text"
+              class="font-semibold text-lg text-white transition-colors duration-300"
+              >Cakrawala Muda</span
+            >
+          </div>
+
+          <!-- Menu Desktop -->
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="#home"
+              class="nav-link text-white hover:text-teal-300 transition-colors duration-300 font-medium focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-offset-2 rounded-md px-2 py-1"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="nav-link text-white hover:text-teal-300 transition-colors duration-300 font-medium focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-offset-2 rounded-md px-2 py-1"
+              >About Us</a
+            >
+            <a
+              href="#programs"
+              class="nav-link text-white hover:text-teal-300 transition-colors duration-300 font-medium focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-offset-2 rounded-md px-2 py-1"
+              >Our Program</a
+            >
+            <a
+              href="#alumni"
+              class="nav-link text-white hover:text-teal-300 transition-colors duration-300 font-medium focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-offset-2 rounded-md px-2 py-1"
+              >Alumni</a
+            >
+            <a
+              href="#merchandise"
+              class="nav-link text-white hover:text-teal-300 transition-colors duration-300 font-medium focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-offset-2 rounded-md px-2 py-1"
+              >Merchandise</a
+            >
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            class="md:hidden p-2 focus:outline-none focus:ring-2 focus:ring-teal-400 rounded-md"
+          >
+            <svg
+              class="w-6 h-6 nav-link text-white transition-colors duration-300"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section - The Visual Hook -->
+    <section
+      id="home"
+      class="relative min-h-screen flex items-center justify-center overflow-hidden"
+    >
+      <!-- Full-Width Background Image with Parallax -->
+      <div class="absolute inset-0 z-0">
+        <!-- High-quality image: Young Indonesians hiking/community service -->
+        <img
+          id="hero-parallax"
+          src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=2070&auto=format&fit=crop"
+          alt="Indonesian Youth Adventure"
+          class="parallax-image w-full h-full object-cover"
+        />
+        <!-- Dark overlay (55% opacity) for text contrast -->
+        <div class="absolute inset-0 bg-black/55"></div>
+      </div>
+
+      <!-- Hero Content - Centered -->
+      <div
+        class="relative z-10 max-w-6xl mx-auto px-6 lg:px-8 text-center py-32"
+      >
+        <!-- Main Headline - Huge, Bold, Impactful -->
+        <h1
+          class="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold text-white mb-8 leading-tight tracking-tight opacity-0 animate-fadeInUp"
+          style="animation-delay: 0.2s; animation-fill-mode: forwards"
+        >
+          Menjelajah <span class="text-teal-400">Cakrawala</span>,<br />
+          Menginspirasi <span class="text-orange-400">Indonesia</span>.
+        </h1>
+
+        <!-- Subheadline -->
+        <p
+          class="text-xl md:text-2xl lg:text-3xl text-gray-200 mb-12 max-w-4xl mx-auto leading-relaxed font-light opacity-0 animate-fadeInUp"
+          style="animation-delay: 0.4s; animation-fill-mode: forwards"
+        >
+          Gerakan kepemudaan untuk belajar, perjalanan, dan pengabdian
+        </p>
+
+        <!-- CTA Buttons -->
+        <div
+          class="flex flex-col sm:flex-row gap-6 justify-center items-center opacity-0 animate-fadeInUp"
+          style="animation-delay: 0.6s; animation-fill-mode: forwards"
+        >
+          <!-- Primary Button -->
+          <a
+            href="#programs"
+            class="group w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-teal-600 to-teal-700 text-white rounded-full font-bold text-lg shadow-2xl shadow-teal-600/40 hover:shadow-teal-600/60 hover:-translate-y-1 hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-teal-500/50"
+          >
+            <span class="flex items-center justify-center gap-2">
+              <svg
+                class="w-5 h-5 group-hover:rotate-12 transition-transform"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 10V3L4 14h7v7l9-11h-7z"
+                />
+              </svg>
+              Daftar Program
+            </span>
+          </a>
+
+          <!-- Secondary Button -->
+          <a
+            href="#about"
+            class="group w-full sm:w-auto px-10 py-4 bg-transparent border-2 border-white text-white rounded-full font-semibold text-lg backdrop-blur-sm hover:bg-white hover:text-teal-900 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-white/50"
+          >
+            <span class="flex items-center justify-center gap-2">
+              Pelajari Lebih Lanjut
+              <svg
+                class="w-5 h-5 group-hover:translate-x-1 transition-transform"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <div
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce opacity-0 animate-fadeIn"
+        style="animation-delay: 1s; animation-fill-mode: forwards"
+      >
+        <div class="flex flex-col items-center gap-2">
+          <span
+            class="text-white/80 text-xs font-medium uppercase tracking-wider"
+            >Scroll</span
+          >
+          <svg
+            class="w-6 h-6 text-white/80"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 14l-7 7m0 0l-7-7m7 7V3"
+            />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (Apa yang Kami Lakukan) -->
+    <section
+      id="about"
+      class="py-24 px-6 lg:px-8 bg-gradient-to-b from-gray-50 to-white"
+    >
+      <div class="max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+          <span
+            class="inline-block px-4 py-2 bg-teal-100 text-teal-700 text-sm font-semibold rounded-full mb-4"
+          >
+            Apa yang Kami Lakukan
+          </span>
+          <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+            Misi Kami untuk <span class="text-teal-600">Indonesia</span>
+          </h2>
+          <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+            Tiga pilar utama yang membentuk generasi pemimpin masa depan
+          </p>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid md:grid-cols-3 gap-8 lg:gap-10">
+          <!-- Card 1: Adventure -->
+          <div class="group">
+            <div
+              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-500 cursor-pointer h-full border border-gray-100"
+            >
+              <!-- Icon -->
+              <div class="flex justify-center mb-6">
+                <div
+                  class="w-20 h-20 bg-gradient-to-br from-teal-400 to-teal-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500"
+                >
+                  <svg
+                    class="w-10 h-10 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Badge -->
+              <div class="flex justify-center mb-4">
+                <span
+                  class="px-3 py-1 bg-teal-100 text-teal-700 text-xs font-semibold rounded-full"
+                >
+                  Adventure
+                </span>
+              </div>
+
+              <!-- Content -->
+              <h3
+                class="text-2xl font-bold text-slate-900 mb-3 text-center group-hover:text-teal-600 transition-colors duration-300"
+              >
+                Jelajah & Perjalanan Edukasi
+              </h3>
+              <p class="text-gray-600 leading-relaxed text-center mb-6">
+                Ikuti ekspedisi pembelajaran ke berbagai daerah di Indonesia,
+                dari pegunungan hingga pesisir, sambil mempelajari budaya lokal
+                dan tantangan lingkungan.
+              </p>
+
+              <!-- Stats -->
+              <div
+                class="flex justify-center gap-6 pt-4 border-t border-gray-100"
+              >
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-teal-600">500+</div>
+                  <div class="text-xs text-gray-500">Peserta</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-teal-600">20+</div>
+                  <div class="text-xs text-gray-500">Destinasi</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Social Impact -->
+          <div class="group">
+            <div
+              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-500 cursor-pointer h-full border border-gray-100"
+            >
+              <!-- Icon -->
+              <div class="flex justify-center mb-6">
+                <div
+                  class="w-20 h-20 bg-gradient-to-br from-orange-400 to-orange-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500"
+                >
+                  <svg
+                    class="w-10 h-10 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Badge -->
+              <div class="flex justify-center mb-4">
+                <span
+                  class="px-3 py-1 bg-orange-100 text-orange-700 text-xs font-semibold rounded-full"
+                >
+                  Social Impact
+                </span>
+              </div>
+
+              <!-- Content -->
+              <h3
+                class="text-2xl font-bold text-slate-900 mb-3 text-center group-hover:text-orange-600 transition-colors duration-300"
+              >
+                Volunteer & Aksi Sosial
+              </h3>
+              <p class="text-gray-600 leading-relaxed text-center mb-6">
+                Terlibat langsung dalam program volunteering untuk memberi
+                dampak positif di masyarakat, dari mengajar di daerah terpencil
+                hingga program lingkungan.
+              </p>
+
+              <!-- Stats -->
+              <div
+                class="flex justify-center gap-6 pt-4 border-t border-gray-100"
+              >
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-orange-600">1000+</div>
+                  <div class="text-xs text-gray-500">Relawan</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-orange-600">15+</div>
+                  <div class="text-xs text-gray-500">Proyek</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Leadership -->
+          <div class="group">
+            <div
+              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-500 cursor-pointer h-full border border-gray-100"
+            >
+              <!-- Icon -->
+              <div class="flex justify-center mb-6">
+                <div
+                  class="w-20 h-20 bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500"
+                >
+                  <svg
+                    class="w-10 h-10 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Badge -->
+              <div class="flex justify-center mb-4">
+                <span
+                  class="px-3 py-1 bg-indigo-100 text-indigo-700 text-xs font-semibold rounded-full"
+                >
+                  Leadership
+                </span>
+              </div>
+
+              <!-- Content -->
+              <h3
+                class="text-2xl font-bold text-slate-900 mb-3 text-center group-hover:text-indigo-600 transition-colors duration-300"
+              >
+                Pengembangan Pemuda
+              </h3>
+              <p class="text-gray-600 leading-relaxed text-center mb-6">
+                Program pelatihan kepemimpinan, soft skills, dan pengembangan
+                karakter melalui kelas, mentoring, dan kegiatan outbound yang
+                menginspirasi.
+              </p>
+
+              <!-- Stats -->
+              <div
+                class="flex justify-center gap-6 pt-4 border-t border-gray-100"
+              >
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-indigo-600">30+</div>
+                  <div class="text-xs text-gray-500">Pelatihan</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-indigo-600">800+</div>
+                  <div class="text-xs text-gray-500">Alumni</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section (Program Kami) - Carousel -->
+    <section id="programs" class="py-24 px-6 lg:px-8 bg-white relative">
+      <div class="max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+          <span
+            class="inline-block px-4 py-2 bg-indigo-100 text-indigo-700 text-sm font-semibold rounded-full mb-4"
+          >
+            Program Kami
+          </span>
+          <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+            Program Unggulan
+          </h2>
+          <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+            Berbagai program menarik untuk mengembangkan potensi Anda
+          </p>
+        </div>
+
+        <!-- Swiper Carousel Container -->
+        <div class="relative">
+          <!-- Swiper -->
+          <div class="swiper programSwiper overflow-visible">
+            <div class="swiper-wrapper pb-12">
+              <!-- Slide 1: Jelajah Cakrawala -->
+              <div class="swiper-slide">
+                <div
+                  class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 border border-gray-100 h-full"
+                >
+                  <!-- Icon Circle (replacing image) -->
+                  <div
+                    class="flex items-center justify-center p-12 bg-gradient-to-br from-teal-50 to-teal-100"
+                  >
+                    <div
+                      class="w-24 h-24 bg-gradient-to-br from-teal-400 to-teal-600 rounded-full flex items-center justify-center shadow-lg"
+                    >
+                      <svg
+                        class="w-12 h-12 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"
+                        />
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <div class="p-8">
+                    <h3
+                      class="text-2xl font-bold text-slate-900 mb-3 text-center"
+                    >
+                      Jelajah Cakrawala
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed text-center mb-6">
+                      Ekspedisi pembelajaran ke berbagai destinasi menarik di
+                      Indonesia untuk mengembangkan wawasan dan karakter.
+                    </p>
+                    <div class="flex justify-center">
+                      <button
+                        class="px-6 py-3 bg-teal-600 text-white rounded-xl hover:bg-teal-700 transition-all duration-300 font-semibold shadow-md hover:shadow-lg"
+                      >
+                        Lihat Detail
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2: Weekend Class -->
+              <div class="swiper-slide">
+                <div
+                  class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 border border-gray-100 h-full"
+                >
+                  <div
+                    class="flex items-center justify-center p-12 bg-gradient-to-br from-orange-50 to-orange-100"
+                  >
+                    <div
+                      class="w-24 h-24 bg-gradient-to-br from-orange-400 to-orange-600 rounded-full flex items-center justify-center shadow-lg"
+                    >
+                      <svg
+                        class="w-12 h-12 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <div class="p-8">
+                    <h3
+                      class="text-2xl font-bold text-slate-900 mb-3 text-center"
+                    >
+                      Weekend Class
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed text-center mb-6">
+                      Kelas pelatihan kepemimpinan dan soft skills setiap akhir
+                      pekan untuk meningkatkan kompetensi.
+                    </p>
+                    <div class="flex justify-center">
+                      <button
+                        class="px-6 py-3 bg-orange-600 text-white rounded-xl hover:bg-orange-700 transition-all duration-300 font-semibold shadow-md hover:shadow-lg"
+                      >
+                        Lihat Detail
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3: Cakrawala Camp -->
+              <div class="swiper-slide">
+                <div
+                  class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 border border-gray-100 h-full"
+                >
+                  <div
+                    class="flex items-center justify-center p-12 bg-gradient-to-br from-indigo-50 to-indigo-100"
+                  >
+                    <div
+                      class="w-24 h-24 bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-full flex items-center justify-center shadow-lg"
+                    >
+                      <svg
+                        class="w-12 h-12 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <div class="p-8">
+                    <h3
+                      class="text-2xl font-bold text-slate-900 mb-3 text-center"
+                    >
+                      Cakrawala Camp
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed text-center mb-6">
+                      Program camping dan outbound untuk membangun karakter,
+                      teamwork, dan leadership skills.
+                    </p>
+                    <div class="flex justify-center">
+                      <button
+                        class="px-6 py-3 bg-indigo-600 text-white rounded-xl hover:bg-indigo-700 transition-all duration-300 font-semibold shadow-md hover:shadow-lg"
+                      >
+                        Lihat Detail
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 4: Volunteer Program -->
+              <div class="swiper-slide">
+                <div
+                  class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 border border-gray-100 h-full"
+                >
+                  <div
+                    class="flex items-center justify-center p-12 bg-gradient-to-br from-purple-50 to-purple-100"
+                  >
+                    <div
+                      class="w-24 h-24 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center shadow-lg"
+                    >
+                      <svg
+                        class="w-12 h-12 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <div class="p-8">
+                    <h3
+                      class="text-2xl font-bold text-slate-900 mb-3 text-center"
+                    >
+                      Volunteer Program
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed text-center mb-6">
+                      Program volunteering untuk memberikan dampak positif
+                      kepada masyarakat dan lingkungan sekitar.
+                    </p>
+                    <div class="flex justify-center">
+                      <button
+                        class="px-6 py-3 bg-purple-600 text-white rounded-xl hover:bg-purple-700 transition-all duration-300 font-semibold shadow-md hover:shadow-lg"
+                      >
+                        Lihat Detail
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="swiper-pagination !bottom-0"></div>
+          </div>
+
+          <!-- Navigation Arrows (Outside Cards) -->
+          <button
+            class="swiper-button-prev !left-0 md:!-left-12 !w-12 !h-12 !bg-white !rounded-full !shadow-lg hover:!bg-teal-600 !text-teal-600 hover:!text-white !transition-all !duration-300 after:!text-xl after:!font-bold"
+            aria-label="Previous slide"
+          ></button>
+          <button
+            class="swiper-button-next !right-0 md:!-right-12 !w-12 !h-12 !bg-white !rounded-full !shadow-lg hover:!bg-teal-600 !text-teal-600 hover:!text-white !transition-all !duration-300 after:!text-xl after:!font-bold"
+            aria-label="Next slide"
+          ></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us & Impact Section -->
+    <section id="about-impact" class="py-24 px-6 lg:px-8 bg-gray-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <!-- Left Side: About Text -->
+          <div class="space-y-6">
+            <div class="inline-block">
+              <span
+                class="inline-flex items-center px-4 py-2 rounded-full bg-teal-100 text-teal-700 text-sm font-semibold mb-4"
+              >
+                <svg
+                  class="w-4 h-4 mr-2"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Tentang Kami
+              </span>
+            </div>
+
+            <h2
+              class="text-4xl md:text-5xl font-bold text-slate-900 leading-tight"
+            >
+              Membangun Generasi
+              <span class="text-teal-600">Pemimpin Masa Depan</span>
+            </h2>
+
+            <div class="space-y-4 text-lg text-gray-600 leading-relaxed">
+              <p>
+                <strong class="text-slate-900">Cakrawala Muda Indonesia</strong>
+                adalah organisasi kepemudaan yang berdedikasi untuk
+                mengembangkan potensi generasi muda Indonesia melalui
+                program-program inspiratif dan transformatif.
+              </p>
+              <p>
+                Kami percaya bahwa setiap pemuda memiliki potensi luar biasa
+                untuk menjadi agen perubahan. Melalui ekspedisi, pelatihan
+                kepemimpinan, dan program volunteering, kami membentuk karakter
+                pemimpin yang tangguh, berempati, dan siap berkontribusi untuk
+                Indonesia.
+              </p>
+              <p class="text-teal-700 font-semibold italic">
+                "Bersama membangun Indonesia yang lebih baik, satu pemuda pada
+                satu waktu."
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-4 pt-4">
+              <a href="#programs" class="btn-primary inline-flex items-center">
+                Lihat Program
+                <svg
+                  class="w-5 h-5 ml-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M13 7l5 5m0 0l-5 5m5-5H6"
+                  />
+                </svg>
+              </a>
+              <a href="#contact" class="btn-secondary inline-flex items-center">
+                Hubungi Kami
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Side: Impact Statistics -->
+          <div class="space-y-8">
+            <div
+              class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100"
+            >
+              <h3 class="text-2xl font-bold text-slate-900 mb-8 text-center">
+                Dampak Kami untuk Indonesia
+              </h3>
+
+              <div class="grid grid-cols-1 gap-6">
+                <!-- Stat 1: Programs -->
+                <div class="impact-stat-card">
+                  <div class="flex items-center space-x-6">
+                    <div class="impact-stat-icon bg-teal-100">
+                      <svg
+                        class="w-8 h-8 text-teal-600"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"
+                        />
+                      </svg>
+                    </div>
+                    <div class="flex-1">
+                      <div class="impact-stat-number text-teal-600">50+</div>
+                      <div class="impact-stat-label">Program Terselenggara</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Stat 2: Alumni -->
+                <div class="impact-stat-card">
+                  <div class="flex items-center space-x-6">
+                    <div class="impact-stat-icon bg-orange-100">
+                      <svg
+                        class="w-8 h-8 text-orange-600"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                        />
+                      </svg>
+                    </div>
+                    <div class="flex-1">
+                      <div class="impact-stat-number text-orange-600">
+                        1000+
+                      </div>
+                      <div class="impact-stat-label">Alumni Aktif</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Stat 3: Provinces -->
+                <div class="impact-stat-card">
+                  <div class="flex items-center space-x-6">
+                    <div class="impact-stat-icon bg-indigo-100">
+                      <svg
+                        class="w-8 h-8 text-indigo-600"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                        />
+                      </svg>
+                    </div>
+                    <div class="flex-1">
+                      <div class="impact-stat-number text-indigo-600">34</div>
+                      <div class="impact-stat-label">Provinsi di Indonesia</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Additional Info -->
+              <div class="mt-8 pt-6 border-t border-gray-200 text-center">
+                <p class="text-sm text-gray-500 mb-3">
+                  Dipercaya oleh berbagai institusi
+                </p>
+                <div
+                  class="flex justify-center items-center space-x-4 text-gray-400"
+                >
+                  <div
+                    class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-6 h-6"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"
+                      />
+                    </svg>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-6 h-6"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-6 h-6"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z"
+                        clip-rule="evenodd"
+                      />
+                      <path
+                        d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section (Testimoni Alumni) -->
+    <section id="alumni" class="py-24 px-6 lg:px-8 bg-slate-50">
+      <div class="max-w-6xl mx-auto">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center text-slate-900 mb-20"
+        >
+          Testimoni Alumni
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-10">
+          <!-- Testimonial 1 -->
+          <div
+            class="bg-white rounded-2xl p-10 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          >
+            <div class="flex items-start space-x-5">
+              <div
+                class="w-20 h-20 bg-slate-200 rounded-full shrink-0 flex items-center justify-center"
+              >
+                <svg
+                  class="w-10 h-10 text-slate-400"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <p class="text-gray-600 italic mb-5 leading-relaxed text-sm">
+                  "Lorem ipsum dolor samet consectetur adipiscing elit.
+                  Pengalaman yang luar biasa dan mengubah cara pandang saya
+                  terhadap Indonesia."
+                </p>
+                <p class="font-semibold text-slate-900 text-base">Nina</p>
+                <p class="text-sm text-gray-500">Universitas Indonesia</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div
+            class="bg-white rounded-2xl p-10 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          >
+            <div class="flex items-start space-x-5">
+              <div
+                class="w-20 h-20 bg-slate-200 rounded-full shrink-0 flex items-center justify-center"
+              >
+                <svg
+                  class="w-10 h-10 text-slate-400"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <p class="text-gray-600 italic mb-5 leading-relaxed text-sm">
+                  "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Saya
+                  menemukan teman-teman hebat dan belajar banyak hal baru."
+                </p>
+                <p class="font-semibold text-slate-900 text-base">Raka</p>
+                <p class="text-sm text-gray-500">Yogyakarta</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-main bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8"
+        >
+          <!-- Column 1: Logo & Tagline -->
+          <div class="space-y-6">
+            <div class="flex items-center space-x-3">
+              <div
+                class="w-12 h-12 bg-gradient-to-br from-teal-400 to-teal-600 rounded-xl flex items-center justify-center shadow-lg"
+              >
+                <svg
+                  class="w-7 h-7 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+              </div>
+              <span class="text-2xl font-bold">Cakrawala Muda</span>
+            </div>
+            <p class="text-gray-400 leading-relaxed text-sm">
+              Organisasi kepemudaan yang berdedikasi membangun generasi pemimpin
+              masa depan Indonesia melalui program inspiratif dan transformatif.
+            </p>
+            <div class="flex items-center space-x-2 text-sm text-teal-400">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span class="font-semibold">Sejak 2018</span>
+            </div>
+          </div>
+
+          <!-- Column 2: Quick Links -->
+          <div>
+            <h3 class="footer-heading text-white font-bold text-lg mb-6">
+              Quick Links
+            </h3>
+            <ul class="space-y-3">
+              <li>
+                <a href="#home" class="footer-link">
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                  Beranda
+                </a>
+              </li>
+              <li>
+                <a href="#about-impact" class="footer-link">
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                  Tentang Kami
+                </a>
+              </li>
+              <li>
+                <a href="#programs" class="footer-link">
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                  Program
+                </a>
+              </li>
+              <li>
+                <a href="#alumni" class="footer-link">
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                  Alumni
+                </a>
+              </li>
+              <li>
+                <a href="#contact" class="footer-link">
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                  Kontak
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Contact Info -->
+          <div>
+            <h3 class="footer-heading text-white font-bold text-lg mb-6">
+              Hubungi Kami
+            </h3>
+            <ul class="space-y-4">
+              <li>
+                <a
+                  href="https://wa.me/628123456789"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-contact-link group"
+                >
+                  <div class="footer-contact-icon bg-green-600">
+                    <svg
+                      class="w-5 h-5"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                      />
+                    </svg>
+                  </div>
+                  <div class="flex-1">
+                    <div class="text-xs text-gray-500 mb-1">WhatsApp</div>
+                    <div
+                      class="text-gray-300 group-hover:text-teal-400 transition-colors font-medium"
+                    >
+                      +62 812-3456-789
+                    </div>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:info@cakrawalamuda.id"
+                  class="footer-contact-link group"
+                >
+                  <div class="footer-contact-icon bg-blue-600">
+                    <svg
+                      class="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                      />
+                    </svg>
+                  </div>
+                  <div class="flex-1">
+                    <div class="text-xs text-gray-500 mb-1">Email</div>
+                    <div
+                      class="text-gray-300 group-hover:text-teal-400 transition-colors font-medium"
+                    >
+                      info@cakrawalamuda.id
+                    </div>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <div class="footer-contact-link">
+                  <div class="footer-contact-icon bg-red-600">
+                    <svg
+                      class="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                      />
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                      />
+                    </svg>
+                  </div>
+                  <div class="flex-1">
+                    <div class="text-xs text-gray-500 mb-1">Alamat</div>
+                    <div class="text-gray-300 text-sm leading-relaxed">
+                      Jl. Pemuda No. 123<br />Jakarta Pusat, DKI Jakarta
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Social Media -->
+          <div>
+            <h3 class="footer-heading text-white font-bold text-lg mb-6">
+              Ikuti Kami
+            </h3>
+            <p class="text-gray-400 text-sm mb-6">
+              Bergabunglah dengan komunitas kami di media sosial untuk update
+              terbaru!
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <!-- Instagram -->
+              <a
+                href="https://instagram.com/cakrawalamuda"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link group"
+                aria-label="Instagram"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+
+              <!-- LinkedIn -->
+              <a
+                href="https://linkedin.com/company/cakrawalamuda"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link group"
+                aria-label="LinkedIn"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+              </a>
+
+              <!-- TikTok -->
+              <a
+                href="https://tiktok.com/@cakrawalamuda"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link group"
+                aria-label="TikTok"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"
+                  />
+                </svg>
+              </a>
+
+              <!-- Facebook -->
+              <a
+                href="https://facebook.com/cakrawalamuda"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link group"
+                aria-label="Facebook"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+
+              <!-- YouTube -->
+              <a
+                href="https://youtube.com/@cakrawalamuda"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link group"
+                aria-label="YouTube"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Mobile App CTAs -->
+            <div class="mt-8 space-y-3">
+              <p
+                class="text-xs text-gray-500 uppercase tracking-wide font-semibold"
+              >
+                Download App
+              </p>
+              <div class="flex flex-col sm:flex-row gap-3">
+                <a href="#" class="footer-app-badge group">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                    />
+                  </svg>
+                  <div class="text-left">
+                    <div class="text-[10px] text-gray-400">Download on</div>
+                    <div
+                      class="text-xs font-semibold text-white group-hover:text-teal-400"
+                    >
+                      App Store
+                    </div>
+                  </div>
+                </a>
+                <a href="#" class="footer-app-badge group">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 
+                    <path
+                      d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626c.591.342.591 1.185 0 1.526l-2.807 1.626L16.5 12l1.198-1.491zm-7.086-6.843L21.548 8.999l-2.302 2.302-8.634-8.635z"
+                    />
+                  </svg>
+                  <div class="text-left">
+                    <div class="text-[10px] text-gray-400">Get it on</div>
+                    <div
+                      class="text-xs font-semibold text-white group-hover:text-teal-400"
+                    >
+                      Google Play
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Bar / Copyright -->
+        <div class="footer-bottom mt-16 pt-8 border-t border-slate-800">
+          <div
+            class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
+          >
+            <p class="text-gray-500 text-sm text-center md:text-left">
+              &copy; 2025
+              <span class="text-gray-400 font-semibold"
+                >Cakrawala Muda Indonesia</span
+              >. All rights reserved.
+            </p>
+            <div
+              class="flex flex-wrap justify-center md:justify-end gap-6 text-sm"
+            >
+              <a
+                href="#"
+                class="text-gray-500 hover:text-teal-400 transition-colors"
+                >Privacy Policy</a
+              >
+              <span class="text-gray-700">|</span>
+              <a
+                href="#"
+                class="text-gray-500 hover:text-teal-400 transition-colors"
+                >Terms of Service</a
+              >
+              <span class="text-gray-700">|</span>
+              <a
+                href="#"
+                class="text-gray-500 hover:text-teal-400 transition-colors"
+                >Sitemap</a
+              >
+            </div>
+          </div>
+
+          <!-- Credits -->
+          <div class="mt-6 text-center">
+            <p class="text-xs text-gray-600">
+              Made with <span class="text-red-500">❤</span> for Indonesian Youth
+              • Designed with Tailwind CSS
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Navbar Scroll Effect & Parallax Script -->
+    <script>
+      // Navbar scroll effect: transparent to solid
+      const navbar = document.getElementById("navbar");
+      const logoText = document.getElementById("logo-text");
+      const navLinks = document.querySelectorAll(".nav-link");
+
+      // Parallax effect for hero section
+      const heroParallax = document.getElementById("hero-parallax");
+      const heroSection = document.getElementById("home");
+
+      // Optimized scroll handler with requestAnimationFrame
+      let ticking = false;
+
+      function updateParallax(scrollY) {
+        // Parallax effect - moves background slower than scroll (0.5 speed)
+        // Only apply parallax while hero section is in viewport
+        if (heroSection && heroParallax) {
+          const heroHeight = heroSection.offsetHeight;
+          if (scrollY < heroHeight) {
+            const parallaxSpeed = 0.5; // Adjust speed (0.5 = half speed)
+            const yPos = scrollY * parallaxSpeed;
+            heroParallax.style.transform = `translate3d(0, ${yPos}px, 0)`;
+          }
+        }
+
+        // Navbar color change
+        if (scrollY > 100) {
+          // Scrolled down - make navbar solid white
+          navbar.classList.add("backdrop-blur-md", "bg-white/95", "shadow-lg");
+          navbar.classList.remove("bg-transparent");
+
+          // Change text colors to dark
+          logoText.classList.remove("text-white");
+          logoText.classList.add("text-slate-900");
+
+          navLinks.forEach((link) => {
+            link.classList.remove("text-white", "hover:text-teal-300");
+            link.classList.add("text-slate-700", "hover:text-teal-600");
+          });
+        } else {
+          // At top - make navbar transparent
+          navbar.classList.remove(
+            "backdrop-blur-md",
+            "bg-white/95",
+            "shadow-lg"
+          );
+          navbar.classList.add("bg-transparent");
+
+          // Change text colors to white
+          logoText.classList.remove("text-slate-900");
+          logoText.classList.add("text-white");
+
+          navLinks.forEach((link) => {
+            link.classList.remove("text-slate-700", "hover:text-teal-600");
+            link.classList.add("text-white", "hover:text-teal-300");
+          });
+        }
+      }
+
+      // Optimized scroll event with RAF
+      window.addEventListener("scroll", () => {
+        const scrollY = window.scrollY;
+
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            updateParallax(scrollY);
+            ticking = false;
+          });
+          ticking = true;
+        }
+      });
+
+      // Initial call on page load
+      updateParallax(window.scrollY);
+    </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Swiper Initialization for Program Carousel -->
+    <script>
+      /**
+       * Program Carousel Configuration
+       *
+       * HOW TO CUSTOMIZE:
+       * 1. Change visible slides per breakpoint in 'breakpoints' object
+       * 2. Enable autoplay by uncommenting the autoplay section
+       * 3. Disable pagination by removing pagination object
+       * 4. Adjust speed, spacing, and loop settings below
+       */
+
+      const programSwiper = new Swiper(".programSwiper", {
+        // Basic settings
+        slidesPerView: 1, // Default: 1 card on mobile
+        spaceBetween: 30, // Gap between cards (px)
+        loop: true, // Infinite loop
+        centeredSlides: false, // Cards align to left/center
+
+        // Responsive breakpoints
+        // Adjust these to change how many cards show at each screen size
+        breakpoints: {
+          // When window width >= 640px (sm)
+          640: {
+            slidesPerView: 1,
+            spaceBetween: 30,
+          },
+          // When window width >= 768px (md)
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 30,
+          },
+          // When window width >= 1024px (lg)
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 40,
+          },
+          // When window width >= 1280px (xl)
+          1280: {
+            slidesPerView: 3,
+            spaceBetween: 40,
+          },
+        },
+
+        // Navigation arrows
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+
+        // Pagination dots
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+          dynamicBullets: true,
+        },
+
+        // Keyboard control
+        keyboard: {
+          enabled: true,
+          onlyInViewport: true,
+        },
+
+        // Touch/swipe settings
+        touchRatio: 1,
+        touchAngle: 45,
+        grabCursor: true,
+
+        // Autoplay (currently disabled - uncomment to enable)
+        /*
+        autoplay: {
+          delay: 5000,              // 5 seconds between slides
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        },
+        */
+
+        // Accessibility
+        a11y: {
+          prevSlideMessage: "Previous program",
+          nextSlideMessage: "Next program",
+          firstSlideMessage: "This is the first program",
+          lastSlideMessage: "This is the last program",
+        },
+
+        // Smooth transitions
+        speed: 600,
+        effect: "slide",
+
+        // Prevent clicks during transition
+        allowTouchMove: true,
+        preventClicks: false,
+        preventClicksPropagation: false,
+      });
+
+      /**
+       * HOW TO ADD NEW CARDS DYNAMICALLY:
+       *
+       * 1. Add a new slide div inside .swiper-wrapper:
+       *    <div class="swiper-slide">
+       *      <!-- Your card HTML here -->
+    </script>
+  </body>
+</html>
